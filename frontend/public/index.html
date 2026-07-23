@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Todos</h1>
+
+      <form id="add-form" class="add-form">
+        <input
+          id="new-title"
+          type="text"
+          placeholder="What needs to be done?"
+          autocomplete="off"
+          required
+        />
+        <input
+          id="new-due-date"
+          type="text"
+          placeholder="MM-DD"
+          aria-label="Due date (MM-DD)"
+          pattern="\d{2}-\d{2}"
+          maxlength="5"
+          title="Enter a due date as MM-DD, e.g. 07-29"
+        />
+        <select id="new-priority" aria-label="Priority">
+          <option value="low">low</option>
+          <option value="medium" selected>medium</option>
+          <option value="high">high</option>
+        </select>
+        <button type="submit">Add</button>
+      </form>
+
+      <p id="status" class="status"></p>
+
+      <ul id="todo-list" class="todo-list"></ul>
+    </main>
+
+    <script src="/config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

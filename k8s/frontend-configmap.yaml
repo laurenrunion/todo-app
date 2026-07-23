@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-config #we reference the env data(API_URL with app.js with this API_BASE = process.env.API_URL
+data:
+  API_URL: "http://api:5000" #in service, metadata.name: api to find backend by service name and 5000 is the port that API backend listens on which has to map where I outlined it listens in the deployment
+
+
+#like an env file

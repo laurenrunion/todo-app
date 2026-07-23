@@ -1,0 +1,41 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Debug Frontend in Chrome",
+            "url": "http://localhost:3000",
+            "webRoot": "${workspaceFolder}/frontend/public"
+        },
+        {
+            "type": "node",
+            "request": "attach",
+            "name": "Attach to Frontend (K8s)",
+            "port": 9229,
+            "address": "localhost",
+            "localRoot": "${workspaceFolder}/frontend",
+            "remoteRoot": "/app"
+        },
+        {
+            "name": "Python Debugger: Flask",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/api/app.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Launch Frontend Server",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}/frontend/server.js"
+        }
+    ]
+}
